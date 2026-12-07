@@ -262,15 +262,15 @@
     "tier6_draws": 0,
     "per_combo": {
       "Frequency Leaders": {
-        "avg_matches": 0.8166666666666667,
-        "t3": 12,
+        "avg_matches": 0.81,
+        "t3": 11,
         "t4": 1,
         "t5": 0,
         "t6": 0,
         "draws": 300
       },
       "Hot + Overdue Balance": {
-        "avg_matches": 0.7966666666666666,
+        "avg_matches": 0.79,
         "t3": 7,
         "t4": 2,
         "t5": 0,
@@ -278,7 +278,7 @@
         "draws": 300
       },
       "Weighted Pick 1": {
-        "avg_matches": 0.8466666666666667,
+        "avg_matches": 0.8433333333333334,
         "t3": 10,
         "t4": 3,
         "t5": 0,
@@ -286,15 +286,15 @@
         "draws": 300
       },
       "Weighted Pick 2": {
-        "avg_matches": 0.85,
-        "t3": 13,
+        "avg_matches": 0.86,
+        "t3": 14,
         "t4": 0,
         "t5": 0,
         "t6": 0,
         "draws": 300
       },
       "Weighted Pick 3": {
-        "avg_matches": 0.9233333333333333,
+        "avg_matches": 0.9266666666666666,
         "t3": 14,
         "t4": 2,
         "t5": 0,

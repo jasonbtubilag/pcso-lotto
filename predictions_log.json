@@ -26714,8 +26714,30 @@
           36
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        19,
+        25,
+        2,
+        29,
+        24,
+        27
+      ],
+      "scores": {
+        "Frequency Leaders": 1,
+        "Hot + Overdue Balance": 0,
+        "Weighted Pick 1": 1,
+        "Weighted Pick 2": 3,
+        "Weighted Pick 3": 1,
+        "Golden Ratio (control)": 0
+      },
+      "jackpot": "25,852,900.28",
+      "prizes": {
+        "Weighted Pick 2": {
+          "matches": 3,
+          "amount": 20,
+          "kind": "fixed"
+        }
+      }
     }
   ],
   "6D Lotto": [
