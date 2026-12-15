@@ -5599,8 +5599,24 @@
           50
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        34,
+        39,
+        55,
+        14,
+        40,
+        12
+      ],
+      "scores": {
+        "Frequency Leaders": 2,
+        "Hot + Overdue Balance": 1,
+        "Weighted Pick 1": 0,
+        "Weighted Pick 2": 1,
+        "Weighted Pick 3": 0,
+        "Golden Ratio (control)": 1
+      },
+      "jackpot": "730,941,675.39",
+      "prizes": {}
     }
   ],
   "Super Lotto 6/49": [
@@ -11209,8 +11225,24 @@
           42
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        29,
+        36,
+        46,
+        41,
+        25,
+        18
+      ],
+      "scores": {
+        "Frequency Leaders": 2,
+        "Hot + Overdue Balance": 0,
+        "Weighted Pick 1": 0,
+        "Weighted Pick 2": 0,
+        "Weighted Pick 3": 1,
+        "Golden Ratio (control)": 0
+      },
+      "jackpot": "25,079,617.67",
+      "prizes": {}
     }
   ],
   "Grand Lotto 6/55": [
@@ -28046,8 +28078,24 @@
           36
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        11,
+        28,
+        42,
+        15,
+        18,
+        31
+      ],
+      "scores": {
+        "Frequency Leaders": 2,
+        "Hot + Overdue Balance": 2,
+        "Weighted Pick 1": 0,
+        "Weighted Pick 2": 0,
+        "Weighted Pick 3": 0,
+        "Golden Ratio (control)": 0
+      },
+      "jackpot": "38,823,945.38",
+      "prizes": {}
     }
   ],
   "6D Lotto": [
@@ -33493,8 +33541,24 @@
           7
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        8,
+        3,
+        9,
+        6,
+        4,
+        4
+      ],
+      "scores": {
+        "Frequency Leaders": 1,
+        "Hot + Overdue Balance": 1,
+        "Weighted Pick 1": 0,
+        "Weighted Pick 2": 0,
+        "Weighted Pick 3": 0,
+        "Golden Ratio (control)": 0
+      },
+      "jackpot": "239,052.68",
+      "prizes": {}
     }
   ],
   "4D Lotto": [
