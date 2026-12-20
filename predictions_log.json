@@ -5751,8 +5751,24 @@
           50
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        55,
+        12,
+        47,
+        9,
+        38,
+        53
+      ],
+      "scores": {
+        "Frequency Leaders": 0,
+        "Hot + Overdue Balance": 0,
+        "Weighted Pick 1": 0,
+        "Weighted Pick 2": 1,
+        "Weighted Pick 3": 0,
+        "Golden Ratio (control)": 0
+      },
+      "jackpot": "750,630,078.90",
+      "prizes": {}
     }
   ],
   "Super Lotto 6/49": [
@@ -11507,8 +11523,24 @@
           42
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        46,
+        42,
+        19,
+        39,
+        20,
+        13
+      ],
+      "scores": {
+        "Frequency Leaders": 1,
+        "Hot + Overdue Balance": 1,
+        "Weighted Pick 1": 0,
+        "Weighted Pick 2": 0,
+        "Weighted Pick 3": 0,
+        "Golden Ratio (control)": 1
+      },
+      "jackpot": "25,164,381.93",
+      "prizes": {}
     }
   ],
   "Grand Lotto 6/55": [
@@ -17241,6 +17273,63 @@
       },
       "jackpot": "",
       "prizes": {}
+    },
+    {
+      "draw_date": "2026-12-21",
+      "generated": "2026-12-20T18:40:44",
+      "history_size": 1644,
+      "combos": {
+        "Frequency Leaders": [
+          9,
+          20,
+          33,
+          42,
+          52,
+          54
+        ],
+        "Hot + Overdue Balance": [
+          5,
+          20,
+          38,
+          42,
+          51,
+          54
+        ],
+        "Weighted Pick 1": [
+          4,
+          6,
+          24,
+          25,
+          41,
+          44
+        ],
+        "Weighted Pick 2": [
+          7,
+          8,
+          13,
+          35,
+          36,
+          53
+        ],
+        "Weighted Pick 3": [
+          12,
+          15,
+          20,
+          34,
+          41,
+          49
+        ],
+        "Golden Ratio (control)": [
+          5,
+          13,
+          26,
+          34,
+          39,
+          47
+        ]
+      },
+      "actual": null,
+      "scores": null
     }
   ],
   "Mega Lotto 6/45": [
@@ -23010,6 +23099,63 @@
       },
       "jackpot": "39,279,793.29",
       "prizes": {}
+    },
+    {
+      "draw_date": "2026-12-21",
+      "generated": "2026-12-20T18:40:44",
+      "history_size": 1643,
+      "combos": {
+        "Frequency Leaders": [
+          3,
+          4,
+          25,
+          38,
+          42,
+          43
+        ],
+        "Hot + Overdue Balance": [
+          4,
+          7,
+          11,
+          25,
+          42,
+          43
+        ],
+        "Weighted Pick 1": [
+          10,
+          17,
+          18,
+          19,
+          34,
+          36
+        ],
+        "Weighted Pick 2": [
+          4,
+          7,
+          34,
+          35,
+          38,
+          41
+        ],
+        "Weighted Pick 3": [
+          10,
+          16,
+          17,
+          18,
+          27,
+          41
+        ],
+        "Golden Ratio (control)": [
+          5,
+          11,
+          22,
+          28,
+          32,
+          39
+        ]
+      },
+      "actual": null,
+      "scores": null
     }
   ],
   "Lotto 6/42": [
@@ -38872,6 +39018,51 @@
       },
       "jackpot": "",
       "prizes": {}
+    },
+    {
+      "draw_date": "2026-12-21",
+      "generated": "2026-12-20T18:40:44",
+      "history_size": 1579,
+      "combos": {
+        "Frequency Leaders": [
+          0,
+          5,
+          0,
+          7
+        ],
+        "Hot + Overdue Balance": [
+          0,
+          3,
+          0,
+          9
+        ],
+        "Weighted Pick 1": [
+          0,
+          7,
+          6,
+          5
+        ],
+        "Weighted Pick 2": [
+          7,
+          1,
+          0,
+          4
+        ],
+        "Weighted Pick 3": [
+          0,
+          4,
+          6,
+          0
+        ],
+        "Golden Ratio (control)": [
+          6,
+          2,
+          8,
+          4
+        ]
+      },
+      "actual": null,
+      "scores": null
     }
   ]
 }
