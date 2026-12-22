@@ -42,7 +42,7 @@
         "draws": 300
       },
       "Weighted Pick 3": {
-        "avg_matches": 0.67,
+        "avg_matches": 0.6633333333333333,
         "t3": 3,
         "t4": 0,
         "t5": 0,
@@ -50,7 +50,7 @@
         "draws": 300
       },
       "Golden Ratio (control)": {
-        "avg_matches": 0.6366666666666667,
+        "avg_matches": 0.6433333333333333,
         "t3": 5,
         "t4": 0,
         "t5": 0,
@@ -129,7 +129,7 @@
     "type": "lotto",
     "N": 49,
     "tested_draws": 300,
-    "avg_best_matches": 1.66,
+    "avg_best_matches": 1.6633333333333333,
     "tier3_draws": 24,
     "tier4_draws": 2,
     "tier5_draws": 0,
@@ -152,7 +152,7 @@
         "draws": 300
       },
       "Weighted Pick 1": {
-        "avg_matches": 0.7166666666666667,
+        "avg_matches": 0.72,
         "t3": 2,
         "t4": 0,
         "t5": 0,
@@ -160,7 +160,7 @@
         "draws": 300
       },
       "Weighted Pick 2": {
-        "avg_matches": 0.69,
+        "avg_matches": 0.6866666666666666,
         "t3": 4,
         "t4": 1,
         "t5": 0,
@@ -168,7 +168,7 @@
         "draws": 300
       },
       "Weighted Pick 3": {
-        "avg_matches": 0.7533333333333333,
+        "avg_matches": 0.76,
         "t3": 5,
         "t4": 0,
         "t5": 0,
@@ -255,7 +255,7 @@
     "type": "lotto",
     "N": 42,
     "tested_draws": 300,
-    "avg_best_matches": 1.9233333333333333,
+    "avg_best_matches": 1.9266666666666667,
     "tier3_draws": 59,
     "tier4_draws": 6,
     "tier5_draws": 0,
@@ -270,7 +270,7 @@
         "draws": 300
       },
       "Hot + Overdue Balance": {
-        "avg_matches": 0.8066666666666666,
+        "avg_matches": 0.8133333333333334,
         "t3": 8,
         "t4": 2,
         "t5": 0,
@@ -278,7 +278,7 @@
         "draws": 300
       },
       "Weighted Pick 1": {
-        "avg_matches": 0.8433333333333334,
+        "avg_matches": 0.85,
         "t3": 10,
         "t4": 3,
         "t5": 0,
@@ -294,7 +294,7 @@
         "draws": 300
       },
       "Weighted Pick 3": {
-        "avg_matches": 0.9266666666666666,
+        "avg_matches": 0.93,
         "t3": 14,
         "t4": 2,
         "t5": 0,
@@ -356,7 +356,7 @@
     "type": "digit",
     "positions": 6,
     "tested_draws": 300,
-    "avg_best_matches": 1.5733333333333333,
+    "avg_best_matches": 1.57,
     "baseline_avg_matches_per_combo": 0.6,
     "tier_draws": {
       "2": 35,
@@ -367,15 +367,15 @@
     },
     "per_combo": {
       "Frequency Leaders": {
-        "avg_matches": 0.6033333333333334,
+        "avg_matches": 0.6,
         "draws": 300
       },
       "Hot + Overdue Balance": {
-        "avg_matches": 0.6566666666666666,
+        "avg_matches": 0.6533333333333333,
         "draws": 300
       },
       "Weighted Pick 1": {
-        "avg_matches": 0.56,
+        "avg_matches": 0.5566666666666666,
         "draws": 300
       },
       "Weighted Pick 2": {
@@ -383,7 +383,7 @@
         "draws": 300
       },
       "Weighted Pick 3": {
-        "avg_matches": 0.5866666666666667,
+        "avg_matches": 0.58,
         "draws": 300
       },
       "Golden Ratio (control)": {
