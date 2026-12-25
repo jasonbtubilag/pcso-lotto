@@ -5897,8 +5897,24 @@
           50
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        51,
+        45,
+        55,
+        31,
+        48,
+        52
+      ],
+      "scores": {
+        "Frequency Leaders": 0,
+        "Hot + Overdue Balance": 0,
+        "Weighted Pick 1": 0,
+        "Weighted Pick 2": 2,
+        "Weighted Pick 3": 0,
+        "Golden Ratio (control)": 0
+      },
+      "jackpot": "500,000,000.00",
+      "prizes": {}
     }
   ],
   "Super Lotto 6/49": [
@@ -17695,6 +17711,63 @@
       },
       "jackpot": "",
       "prizes": {}
+    },
+    {
+      "draw_date": "2026-12-26",
+      "generated": "2026-12-25T19:57:35",
+      "history_size": 1646,
+      "combos": {
+        "Frequency Leaders": [
+          9,
+          20,
+          33,
+          42,
+          52,
+          54
+        ],
+        "Hot + Overdue Balance": [
+          9,
+          20,
+          38,
+          42,
+          45,
+          51
+        ],
+        "Weighted Pick 1": [
+          4,
+          5,
+          23,
+          30,
+          43,
+          45
+        ],
+        "Weighted Pick 2": [
+          3,
+          9,
+          27,
+          43,
+          48,
+          52
+        ],
+        "Weighted Pick 3": [
+          3,
+          13,
+          16,
+          26,
+          32,
+          44
+        ],
+        "Golden Ratio (control)": [
+          5,
+          13,
+          26,
+          34,
+          39,
+          47
+        ]
+      },
+      "actual": null,
+      "scores": null
     }
   ],
   "Mega Lotto 6/45": [
@@ -23665,8 +23738,30 @@
           39
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        31,
+        27,
+        20,
+        36,
+        2,
+        6
+      ],
+      "scores": {
+        "Frequency Leaders": 0,
+        "Hot + Overdue Balance": 0,
+        "Weighted Pick 1": 1,
+        "Weighted Pick 2": 4,
+        "Weighted Pick 3": 1,
+        "Golden Ratio (control)": 0
+      },
+      "jackpot": "52,246,901.52",
+      "prizes": {
+        "Weighted Pick 2": {
+          "matches": 4,
+          "amount": 1500,
+          "kind": "up to"
+        }
+      }
     }
   ],
   "Lotto 6/42": [
@@ -29603,6 +29698,63 @@
       },
       "jackpot": "10,000,000.00",
       "prizes": {}
+    },
+    {
+      "draw_date": "2026-12-26",
+      "generated": "2026-12-25T19:57:35",
+      "history_size": 1639,
+      "combos": {
+        "Frequency Leaders": [
+          5,
+          18,
+          19,
+          31,
+          35,
+          41
+        ],
+        "Hot + Overdue Balance": [
+          7,
+          18,
+          21,
+          31,
+          36,
+          41
+        ],
+        "Weighted Pick 1": [
+          9,
+          12,
+          20,
+          23,
+          25,
+          36
+        ],
+        "Weighted Pick 2": [
+          9,
+          12,
+          23,
+          26,
+          35,
+          38
+        ],
+        "Weighted Pick 3": [
+          8,
+          9,
+          12,
+          23,
+          36,
+          42
+        ],
+        "Golden Ratio (control)": [
+          4,
+          10,
+          20,
+          26,
+          30,
+          36
+        ]
+      },
+      "actual": null,
+      "scores": null
     }
   ],
   "6D Lotto": [
@@ -35358,6 +35510,63 @@
       },
       "jackpot": "1,110,888.52",
       "prizes": {}
+    },
+    {
+      "draw_date": "2026-12-26",
+      "generated": "2026-12-25T19:57:35",
+      "history_size": 1573,
+      "combos": {
+        "Frequency Leaders": [
+          8,
+          9,
+          9,
+          4,
+          1,
+          2
+        ],
+        "Hot + Overdue Balance": [
+          8,
+          9,
+          9,
+          9,
+          1,
+          7
+        ],
+        "Weighted Pick 1": [
+          9,
+          1,
+          8,
+          6,
+          5,
+          4
+        ],
+        "Weighted Pick 2": [
+          4,
+          3,
+          0,
+          7,
+          1,
+          1
+        ],
+        "Weighted Pick 3": [
+          2,
+          8,
+          9,
+          2,
+          4,
+          1
+        ],
+        "Golden Ratio (control)": [
+          6,
+          2,
+          8,
+          4,
+          0,
+          7
+        ]
+      },
+      "actual": null,
+      "scores": null
     }
   ],
   "4D Lotto": [
@@ -39982,8 +40191,22 @@
           4
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        5,
+        2,
+        2,
+        1
+      ],
+      "scores": {
+        "Frequency Leaders": 0,
+        "Hot + Overdue Balance": 0,
+        "Weighted Pick 1": 0,
+        "Weighted Pick 2": 0,
+        "Weighted Pick 3": 0,
+        "Golden Ratio (control)": 0
+      },
+      "jackpot": "",
+      "prizes": {}
     }
   ]
 }
