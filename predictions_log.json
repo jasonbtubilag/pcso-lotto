@@ -6122,8 +6122,24 @@
           50
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        10,
+        24,
+        22,
+        40,
+        50,
+        4
+      ],
+      "scores": {
+        "Frequency Leaders": 1,
+        "Hot + Overdue Balance": 1,
+        "Weighted Pick 1": 0,
+        "Weighted Pick 2": 0,
+        "Weighted Pick 3": 0,
+        "Golden Ratio (control)": 1
+      },
+      "jackpot": "500,527,079.94",
+      "prizes": {}
     }
   ],
   "Super Lotto 6/49": [
@@ -18358,6 +18374,63 @@
       },
       "jackpot": "80,522,572.43",
       "prizes": {}
+    },
+    {
+      "draw_date": "2027-01-02",
+      "generated": "2027-01-01T21:24:04",
+      "history_size": 1649,
+      "combos": {
+        "Frequency Leaders": [
+          9,
+          20,
+          33,
+          42,
+          52,
+          54
+        ],
+        "Hot + Overdue Balance": [
+          9,
+          20,
+          38,
+          42,
+          45,
+          51
+        ],
+        "Weighted Pick 1": [
+          6,
+          8,
+          11,
+          24,
+          34,
+          55
+        ],
+        "Weighted Pick 2": [
+          2,
+          17,
+          23,
+          28,
+          29,
+          55
+        ],
+        "Weighted Pick 3": [
+          2,
+          3,
+          18,
+          29,
+          41,
+          47
+        ],
+        "Golden Ratio (control)": [
+          5,
+          13,
+          26,
+          34,
+          39,
+          47
+        ]
+      },
+      "actual": null,
+      "scores": null
     }
   ],
   "Mega Lotto 6/45": [
@@ -24553,8 +24626,24 @@
           39
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        9,
+        32,
+        30,
+        39,
+        33,
+        40
+      ],
+      "scores": {
+        "Frequency Leaders": 0,
+        "Hot + Overdue Balance": 0,
+        "Weighted Pick 1": 1,
+        "Weighted Pick 2": 0,
+        "Weighted Pick 3": 0,
+        "Golden Ratio (control)": 2
+      },
+      "jackpot": "15,000,000.00",
+      "prizes": {}
     }
   ],
   "Lotto 6/42": [
@@ -30710,6 +30799,63 @@
       },
       "jackpot": "11,187,251.39",
       "prizes": {}
+    },
+    {
+      "draw_date": "2027-01-02",
+      "generated": "2027-01-01T21:24:04",
+      "history_size": 1642,
+      "combos": {
+        "Frequency Leaders": [
+          5,
+          16,
+          18,
+          19,
+          31,
+          41
+        ],
+        "Hot + Overdue Balance": [
+          7,
+          18,
+          19,
+          25,
+          31,
+          41
+        ],
+        "Weighted Pick 1": [
+          1,
+          16,
+          18,
+          19,
+          25,
+          30
+        ],
+        "Weighted Pick 2": [
+          7,
+          19,
+          20,
+          24,
+          29,
+          36
+        ],
+        "Weighted Pick 3": [
+          1,
+          9,
+          10,
+          29,
+          38,
+          41
+        ],
+        "Golden Ratio (control)": [
+          4,
+          10,
+          20,
+          26,
+          30,
+          36
+        ]
+      },
+      "actual": null,
+      "scores": null
     }
   ],
   "6D Lotto": [
@@ -36684,6 +36830,63 @@
       },
       "jackpot": "1,540,593.32",
       "prizes": {}
+    },
+    {
+      "draw_date": "2027-01-02",
+      "generated": "2027-01-01T21:24:04",
+      "history_size": 1576,
+      "combos": {
+        "Frequency Leaders": [
+          8,
+          9,
+          9,
+          4,
+          1,
+          2
+        ],
+        "Hot + Overdue Balance": [
+          8,
+          9,
+          9,
+          9,
+          1,
+          7
+        ],
+        "Weighted Pick 1": [
+          5,
+          0,
+          7,
+          7,
+          1,
+          4
+        ],
+        "Weighted Pick 2": [
+          9,
+          0,
+          8,
+          1,
+          2,
+          2
+        ],
+        "Weighted Pick 3": [
+          3,
+          6,
+          6,
+          2,
+          0,
+          4
+        ],
+        "Golden Ratio (control)": [
+          6,
+          2,
+          8,
+          4,
+          0,
+          7
+        ]
+      },
+      "actual": null,
+      "scores": null
     }
   ],
   "4D Lotto": [
@@ -41485,8 +41688,22 @@
           4
         ]
       },
-      "actual": null,
-      "scores": null
+      "actual": [
+        1,
+        5,
+        1,
+        9
+      ],
+      "scores": {
+        "Frequency Leaders": 0,
+        "Hot + Overdue Balance": 0,
+        "Weighted Pick 1": 0,
+        "Weighted Pick 2": 0,
+        "Weighted Pick 3": 0,
+        "Golden Ratio (control)": 0
+      },
+      "jackpot": "",
+      "prizes": {}
     }
   ]
 }
